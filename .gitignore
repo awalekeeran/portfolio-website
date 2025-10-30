@@ -49,3 +49,6 @@ lerna-debug.log*
 *.temp
 .temp/
 .tmp/
+
+# PDF files
+*.pdf

@@ -70,7 +70,7 @@ VITE_CONTACT_EMAIL=your.email@example.com
 
 ## Blog Content Integration
 
-This website fetches blog content from a separate repository: [blog-content](https://github.com/YOUR_USERNAME/blog-content)
+This website fetches blog content from a separate repository: [blog-content](https://github.com/awalekeeran/blog-content)
 
 The blog content is managed separately to:
 - Keep content version controlled
@@ -110,6 +110,6 @@ MIT License - feel free to use this as inspiration for your own portfolio!
 
 ## Contact
 
-- GitHub: [@YOUR_USERNAME](https://github.com/awalekeeran)
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/awalekiran/)
+- GitHub: [@awalekeeran](https://github.com/awalekeeran)
+- LinkedIn: [awalekiran](https://www.linkedin.com/in/awalekiran/)
 - Email: keeran357@gmail.com
